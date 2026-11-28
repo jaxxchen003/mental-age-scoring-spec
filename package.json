@@ -1,0 +1,18 @@
+{
+  "name": "mental-age-scoring-spec",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Open 5-axis behavioral mental age scoring model and stateless #r= URL-hash codec used by MentalAgeHub.",
+  "homepage": "https://mentalagehub.com/",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "mental-age",
+    "scoring-model",
+    "url-hash",
+    "stateless",
+    "privacy-first"
+  ]
+}
