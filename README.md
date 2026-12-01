@@ -1,6 +1,14 @@
+<div align="center">
+
+<a href="https://mentalagehub.com/"><img src="assets/era-dial-logo.png" alt="MentalAgeHub — Era Dial Logo" width="84" height="84" /></a>
+
 # Mental Age Scoring Spec & Stateless `#r=` Hash Codec
 
 Reference specification and zero-dependency ES module implementation for the open 5-axis behavioral scoring model and privacy-first URL fragment sharing format used by **[MentalAgeHub](https://mentalagehub.com/)**.
+
+[![MentalAgeHub — Era Atlas 5-Axis Mental Age & Personality Tests](assets/era-atlas-og-1200x630.png)](https://mentalagehub.com/)
+
+</div>
 
 > **Scope Disclaimer**: This model is built strictly for entertainment and personal self-reflection. It is **not** a clinical diagnostic, medical evaluation, or IQ test. For historical background on Alfred Binet's 1905 psychometric concept vs. modern recreational quizzes, read [Mental Age vs. Chronological Age](https://mentalagehub.com/mental-age-vs-chronological-age).
 
