@@ -71,11 +71,14 @@ console.log(decodeResultHash(`https://mentalagehub.com/${hash}`));
 
 ---
 
-## Live Interactive Tools
+## Live Interactive Tools (Era Atlas Collection)
 
-- **Flagship Quiz**: [Mental Age Test](https://mentalagehub.com/)
-- **Sliders & Friend Compare**: [Mental Age Calculator](https://mentalagehub.com/mental-age-calculator)
-- **Companion Quizzes**: [Emotional Age Test](https://mentalagehub.com/emotional-age-test) · [Soul Age Test](https://mentalagehub.com/soul-age-test)
+All 10 interactive tools and companion guides run 100% locally in the browser with zero sign-up:
+
+- **Flagship Quiz & Friend PK**: [Mental Age Test](https://mentalagehub.com/) · [Mental Age Calculator & PK](https://mentalagehub.com/mental-age-calculator)
+- **Age & Maturity Matrix**: [Soul Age Test](https://mentalagehub.com/soul-age-test) · [Emotional Age Test](https://mentalagehub.com/emotional-age-test) · [Mental Age vs. Chronological Age Guide](https://mentalagehub.com/mental-age-vs-chronological-age)
+- **Personality & Visual Tools**: [Handwriting Personality Test](https://mentalagehub.com/handwriting-personality-test) · [Handwriting Analysis Chart](https://mentalagehub.com/handwriting-analysis-chart) · [7 Deadly Sins & Virtues Test](https://mentalagehub.com/7-deadly-sins-test) · [Anime Dere Type Test](https://mentalagehub.com/dere-test) · [Four Temperaments Test](https://mentalagehub.com/four-temperaments-test) · [Moral Alignment Test](https://mentalagehub.com/moral-alignment-test) · [Color Personality Test](https://mentalagehub.com/color-personality-test)
+- **Full Directory & German Edition**: [All 10 Era Atlas Tests](https://mentalagehub.com/tests) · [Deutsch — Geistiges Alter Test](https://mentalagehub.com/de)
 
 ## License
 
