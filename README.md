@@ -10,7 +10,7 @@ Reference specification and zero-dependency ES module implementation for the ope
 
 </div>
 
-> **Scope Disclaimer**: This model is built strictly for entertainment and personal self-reflection. It is **not** a clinical diagnostic, medical evaluation, or IQ test. For historical background on Alfred Binet's 1905 psychometric concept vs. modern recreational quizzes, read [Mental Age vs. Chronological Age](https://mentalagehub.com/mental-age-vs-chronological-age) or our psychology explainer [What Is Mental Age?](https://mentalagehub.com/what-is-mental-age).
+> **Scope Disclaimer**: This model is built strictly for entertainment and personal self-reflection. It is **not** a clinical diagnostic, medical evaluation, or IQ test. For historical background on Alfred Binet's 1905 psychometric concept vs. modern recreational quizzes, read [Mental Age vs. Chronological Age](https://mentalagehub.com/mental-age-vs-chronological-age).
 
 ---
 
@@ -76,7 +76,7 @@ console.log(decodeResultHash(`https://mentalagehub.com/${hash}`));
 All 10 interactive tools and companion reference guides run 100% locally in the browser with zero sign-up:
 
 - **Flagship Quiz & Friend PK**: [Mental Age Test](https://mentalagehub.com/) · [Mental Age Calculator & PK](https://mentalagehub.com/mental-age-calculator)
-- **Age & Psychology Guides**: [Soul Age Test](https://mentalagehub.com/soul-age-test) · [Emotional Age Test](https://mentalagehub.com/emotional-age-test) · [Mental Age vs. Chronological Age](https://mentalagehub.com/mental-age-vs-chronological-age) · [What Is Mental Age?](https://mentalagehub.com/what-is-mental-age)
+- **Age & Psychology Guides**: [Soul Age Test](https://mentalagehub.com/soul-age-test) · [Emotional Age Test](https://mentalagehub.com/emotional-age-test) · [Mental Age vs. Chronological Age](https://mentalagehub.com/mental-age-vs-chronological-age)
 - **Personality & Visual Tools**: [Handwriting Personality Test](https://mentalagehub.com/handwriting-personality-test) · [Handwriting Analysis Chart](https://mentalagehub.com/handwriting-analysis-chart) · [7 Deadly Sins & Virtues Test](https://mentalagehub.com/7-deadly-sins-test) · [Anime Dere Type Test](https://mentalagehub.com/dere-test) · [Anime Dere Type Chart](https://mentalagehub.com/dere-type-chart) · [Four Temperaments Test](https://mentalagehub.com/four-temperaments-test) · [Moral Alignment Test](https://mentalagehub.com/moral-alignment-test) · [Color Personality Test](https://mentalagehub.com/color-personality-test)
 - **Full Directory & German Edition**: [All 10 Era Atlas Tests](https://mentalagehub.com/tests) · [Deutsch — Geistiges Alter Test](https://mentalagehub.com/de)
 
